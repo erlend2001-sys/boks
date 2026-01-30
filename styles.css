@@ -1,0 +1,80 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f2f4f8;
+  color: #0f172a;
+}
+
+.layout {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.die-button {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.die-button:focus-visible {
+  outline: 3px solid #3b82f6;
+  outline-offset: 8px;
+  border-radius: 28px;
+}
+
+#die {
+  width: 200px;
+  height: 200px;
+  transition: transform 0.25s ease;
+}
+
+.die-button:active #die {
+  transform: scale(0.97) rotate(2deg);
+}
+
+.die-surface {
+  fill: #ffffff;
+  stroke: #111111;
+  stroke-width: 6;
+}
+
+.pip {
+  fill: #111111;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.pip.is-visible {
+  opacity: 1;
+}
+
+.hint {
+  margin: 0;
+  color: #475569;
+}
+
+.loss-message {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #dc2626;
+}
+
+.loss-message p {
+  margin: 0;
+}
